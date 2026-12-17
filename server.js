@@ -1,3 +1,1 @@
-console.log("Hello world")
-a = 25
-console.log(a)
+console.log("hello to the world")
